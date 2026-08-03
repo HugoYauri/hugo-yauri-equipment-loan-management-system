@@ -35,7 +35,6 @@ aplicación, el archivo Compose, la persistencia y los diagramas.
 
 **Hugo Matias Yauri Santaria** — líder de la edición de portafolio y mantenedor.
 
-Desarrollado en el curso *Sistemas Operativos* de la Universidad de Lima, bajo
-la supervisión del profesor George Romero. Consulta
+Desarrollado en el curso *Sistemas Operativos* de la Universidad de Lima.
+Consulta
 [`PROVENANCE.md`](PROVENANCE.md).
-

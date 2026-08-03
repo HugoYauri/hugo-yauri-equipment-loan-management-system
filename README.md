@@ -57,6 +57,5 @@ LICENSE-DOCS.md
 **Hugo Matias Yauri Santaria** — portfolio edition lead and repository
 maintainer.
 
-Developed in the context of *Operating Systems* at Universidad de Lima,
-supervised by Professor George Romero. See [PROVENANCE.md](PROVENANCE.md).
-
+Developed in the context of *Operating Systems* at Universidad de Lima. See
+[PROVENANCE.md](PROVENANCE.md).
